@@ -24,10 +24,6 @@ details {
 	width: 100%;
 	font-size: 1.5rem;
 	margin-top: 1rem;
-	height: auto;
-	display: flex;
-	flex-direction: column;
-	flex-wrap: wrap;
 }
 
 summary {
